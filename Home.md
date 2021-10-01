@@ -1,1 +1,16 @@
-Welcome to the PI-2122i-LEIC52D wiki!
+# Internet Programming LI52D 1st Semester 2021/2022
+
+* [Lessons](lessons)
+* [Evaluation PT](evaluation)
+* [Bibliography](bibliography)
+* [Homeworks](homework)
+
+***
+
+## Assessments of previous years:
+
+* [Teste 1 - Semestre de Verão - 2016/17](exames/isel-pi-2016-17-sem2-teste1.pdf)
+* [Teste 2 - Semestre de Verão - 2016/17](exames/isel-pi-2016-17-sem2-teste2.pdf)
+* [Teste 1 - Semestre de Inverno - 2017/18](exames/PI-1718-1-teste1.pdf)
+* [Teste 2 - Semestre de Inverno - 2017/18](exames/PI-1718-1-teste2.pdf)
+* [Teste 1 - Semestre de Verão - 2020/21](exames/PI-2121-2_1E.pdf)

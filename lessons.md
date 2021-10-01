@@ -1,0 +1,50 @@
+**Aulas**
+* _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
+* _04-10-2021_ - [Lesson 02 - Scopes and Types](#aula-02)
+* _06-10-2021_ - [Lesson 03 - Functions, Objects and _Prototype_](#aula-03)
+
+**Reference Book**: 
+* [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
+
+---
+
+## <a name="aula-01">Lesson 01 - Introduction</a>
+
+* Evaluation rules
+* Bibliography
+* Reference documentation - [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web)
+* Historical review of JavaScript evolution since its appearance in 1995 as an auxiliary browser _scripting_ language to nowadays and NodeJS as managed runtime environment.
+* JavaScript fulfilling 2 roles:
+  1. high-level programming language (e.g. Java, C, etc.)
+  2. and, intermediate representation (e.g. bytecodes, IL) in deployable modules.
+* SLIDES: [pi-lesson01.pdf](slides/pi-lesson01.pdf)
+
+
+## <a name="aula-02">Lesson 02 - Scopes and Typess</a>
+
+* JavaScript characteristics: **dynamic**, **untyped**, e **interpreted**.
+* [Duck Typing](https://en.wikipedia.org/wiki/Duck_typing)
+* Dynamic -- adding and removing properties at runtime:
+   * `obj.new_prop` -- adding a new property to `obj`
+   * `delete obj.prop` -- removing a property from `obj`
+* Development environment:
+   * `use strict`
+   * **ESLint** -- Javascript _linter_
+   * Editor e.g. Visual Code, Notepad, InteliJ, etc.
+* Scopes:
+   * `let` e `const` – _Temporal Dead Zone_ **cannot** be accessed out of declaration block.
+   * ~~`var` - function scope. AVOID it~~
+* EcmaScript 6th edition - type system: `Object` and **Primitives** (all others that are not `Object`)
+* Primitive Types: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+* operator `typeof` and `instanceof`
+* **Object Literal**: `{ prop1: valor1, prop: valor2, …}`
+* **properties** object members that store values.
+* SLIDES: [pi-lesson02.pdf](slides/pi-lesson02.pdf)
+
+
+## <a name="aula-03">Lesson 03 - Functions, Objects and _Prototype_</a>
+
+* **Node.js**:
+  * = `VM` +  packages (libraries) and dependencies management.
+  * = `V8 ` +  `NPM` _package manager_
+* **V8 JavaScript Engine** -- open-source JavaScript engine developed for Google Chrome created by Lars Bak and first released in 2008. 
