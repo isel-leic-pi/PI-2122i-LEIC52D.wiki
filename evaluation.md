@@ -11,7 +11,7 @@ A nota final será a melhor classificação obtida através da seguinte fórmula
 Detalhe de cada componente da avaliação:
 
   * [T] **1 Teste** realizado na época normal de exames. Na época de recurso poderá ser repetido o teste.
-  * [E] **Exercícios**
+  * [E] **Exercícios** - partilhe o seu código com o utilizador `fmcarvalho` num  repositório Github privado com o nome `iselpi2021-your_number`.
   * [P] **trabalho prático** com 3 partes. A classificação individual de cada elemento do grupo será apurada em discussões dos trabalhos realizadas durante o semestre.
 
 **Para ser aprovado na disciplina, o aluno deverá verificar todas as condições seguintes**:

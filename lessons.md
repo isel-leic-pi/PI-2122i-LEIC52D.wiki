@@ -27,6 +27,7 @@
    * `delete obj.prop` -- removing a property from `obj`
 ***
 * SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
+* [Homework 1](homework#homework-01)
 
 
 ## <a name="aula-02">Lesson 02 - JavaScript Environment</a>
@@ -54,6 +55,7 @@
    * ~~`var` - function scope. AVOID it~~
 ***
 * SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
+* [Homework 2](homework#homework-02)
 
 ## <a name="aula-03">Lesson 03 - Functions, Objects and _Prototype_</a>
 
