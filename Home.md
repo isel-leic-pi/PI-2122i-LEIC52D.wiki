@@ -1,5 +1,6 @@
 # Internet Programming LI52D 1st Semester 2021/2022
 
+* [Slack](https://join.slack.com/t/iselleicipwpi-2122-1/shared_invite/zt-wl91bg3p-O6IWVMx7vnZsd0zlhonaLg)
 * [Lessons](lessons)
 * [Evaluation PT](evaluation)
 * [Bibliography](bibliography)
