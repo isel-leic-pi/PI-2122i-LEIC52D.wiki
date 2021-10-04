@@ -1,6 +1,6 @@
 **Aulas**
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
-* _04-10-2021_ - [Lesson 02 - Scopes and Types](#aula-02)
+* _04-10-2021_ - [Lesson 02 - JavaScript Environment](#aula-02)
 * _06-10-2021_ - [Lesson 03 - Functions, Objects and _Prototype_](#aula-03)
 
 **Reference Book**: 
@@ -29,7 +29,7 @@
 * SLIDES: [pi-lesson01.pdf](slides/pi-lesson01.pdf)
 
 
-## <a name="aula-02">Lesson 02 - Scopes and Typess</a>
+## <a name="aula-02">Lesson 02 - JavaScript Environment</a>
 
 * JavaScript single-threaded:
   * _single-threaded_ programming model.
