@@ -26,7 +26,7 @@
    * `obj.new_prop` -- adding a new property to `obj`
    * `delete obj.prop` -- removing a property from `obj`
 ***
-* SLIDES: [pi-lesson01.pdf](slides/pi-lesson01.pdf)
+* SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
 
 
 ## <a name="aula-02">Lesson 02 - JavaScript Environment</a>
@@ -52,6 +52,8 @@
 * Scopes:
    * `let` e `const` – _Temporal Dead Zone_ **cannot** be accessed out of declaration block.
    * ~~`var` - function scope. AVOID it~~
+***
+* SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
 
 ## <a name="aula-03">Lesson 03 - Functions, Objects and _Prototype_</a>
 
