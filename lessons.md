@@ -51,7 +51,7 @@
    * **ESLint** -- Javascript _linter_
    * Editor e.g. Visual Code, Notepad, InteliJ, etc.
 * Scopes:
-   * `let` e `const` – _Temporal Dead Zone_ **cannot** be accessed out of declaration block.
+   * `let` and `const` – _Temporal Dead Zone_ **cannot** be accessed out of declaration block.
    * ~~`var` - function scope. AVOID it~~
 ***
 * SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
