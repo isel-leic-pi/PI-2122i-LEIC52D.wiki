@@ -1,6 +1,6 @@
-**Aulas**
+**Lessons:**
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
-* _04-10-2021_ - [Lesson 02 - JavaScript Environment](#aula-02)
+* _04-10-2021_ - [Lesson 02 - JavaScript Environment - Chapter 1 and 2](#aula-02)
 * _06-10-2021_ - [Lesson 03 - Functions, Objects and _Prototype_](#aula-03)
 
 **Reference Book**: 
@@ -16,13 +16,13 @@
 ***
 * Historical review of JavaScript since:
   * 1995 as an auxiliary browser _scripting_ language 
-  * to nowadays and NodeJS as managed runtime environment.
+  * to nowadays and NodeJS as managed runtime environment (VM).
 * JavaScript fulfilling 2 roles:
   1. high-level programming language (e.g. Java, C, etc.)
   2. and, intermediate representation (e.g. bytecodes, IL) in deployable modules.
-* JavaScript characteristics: **dynamic**, **untyped**, e **interpreted**.
+* JavaScript characteristics: **interpreted**, **untyped**, and **dynamic**.
 * [Duck Typing](https://en.wikipedia.org/wiki/Duck_typing)
-* Dynamic -- adding and removing properties at runtime:
+* Dynamic -- e.g. adding and removing properties at runtime:
    * `obj.new_prop` -- adding a new property to `obj`
    * `delete obj.prop` -- removing a property from `obj`
 ***
@@ -30,7 +30,7 @@
 * [Homework 1](homework#homework-01)
 
 
-## <a name="aula-02">Lesson 02 - JavaScript Environment</a>
+## <a name="aula-02">Lesson 02 - JavaScript Environment  - Chapter 1 and 2</a>
 
 * JavaScript single-threaded:
   * _single-threaded_ programming model.
