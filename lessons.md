@@ -1,7 +1,7 @@
 **Lessons:**
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
 * _04-10-2021_ - [Lesson 02 - JavaScript Environment - Chapter 1 and 2](#aula-02)
-* _06-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
+* _07-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
