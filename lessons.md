@@ -1,7 +1,7 @@
 **Lessons:**
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
 * _04-10-2021_ - [Lesson 02 - JavaScript Environment - Chapter 1 and 2](#aula-02)
-* _06-10-2021_ - [Lesson 03 - Functions, Objects and _Prototype_](#aula-03)
+* _06-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -57,10 +57,24 @@
 * SLIDES: [pi-week01.pdf](slides/pi-week01.pdf)
 * [Homework 2](homework#homework-02)
 
-## <a name="aula-03">Lesson 03 - Functions, Objects and _Prototype_</a>
+## <a name="aula-03">Lesson 03 - Functions - Chapter 3</a>
 
-* EcmaScript 6th edition - type system: `Object` and **Primitives** (all others that are not `Object`)
+* EcmaScript - type system: `Object` and **Primitives** (all others that are not `Object`)
 * Primitive Types: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
-* operator `typeof` and `instanceof`
-* **Object Literal**: `{ prop1: valor1, prop: valor2, …}`
-* **properties** object members that store values.
+* operator `typeof`
+***
+* Function definition, e.g. `const square = function(x) { return x * x }`
+* local scope `<versus>` global scope
+* _nested scope_
+* Functions as values ([First-class function](https://en.wikipedia.org/wiki/First-class_function))
+* Declaration notation, e.g. `function square(x) { return x * x }`
+* Arrow functions -- aka _lambdas_, e.g. `const square = x => x * x`
+* **Closures** -- A function that references _bindings_ from _local scopes_ around it
+```js
+function multiplier(factor) {
+    return number => number * factor // factor is a binding from the multiplier call
+}
+```
+***
+* SLIDES: [pi-week02.pdf](slides/pi-week02.pdf)
+* [Homework 3](homework#homework-03)
