@@ -2,6 +2,8 @@
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
 * _04-10-2021_ - [Lesson 02 - JavaScript Environment - Chapter 1 and 2](#aula-02)
 * _07-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
+* _07-10-2021_ - [Lesson 04 - Arrays and Objects - Chapter 4](#aula-04)
+* _07-10-2021_ - [Lesson 05 - Exercises](#aula-05)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -78,3 +80,31 @@ function multiplier(factor) {
 ***
 * SLIDES: [pi-week02.pdf](slides/pi-week02.pdf)
 * [Homework 3](homework#homework-03)
+
+## <a name="aula-04">Lesson 04 - Arrays and Objects - Chapter 4</a>
+
+* Array -- A data type for storing sequences of values.
+* Properties accessors -- _Bracket notation_ vs _Dot notation_
+* Array methods: `push()` and `pop()`
+* Objects as collections of _properties_ (`<=>` fields in JVM and `!=` of getters and setters).
+* Object expression, e.g. `{...}`
+* JSON (JavaScript Object Notation)
+* Reflection through `Object.keys()` and `Object.assign()`
+* Immutable values _versus_ Mutability
+* Identity _versus_ Equality
+***
+* SLIDES: [pi-week02.pdf](slides/pi-week02.pdf)
+
+## <a name="aula-05">Lesson 05 - Exercises</a>
+
+[Chapter 4 - Exercise 1 - The sum of a range](https://eloquentjavascript.net/04_data.html#i_8ZspxiCEC/)
+
+Write a `range` function that takes 3 arguments, `start`, `end` and `step`, and
+returns an array numbers from `start` up to (and including) `end` incremented by
+`step`.
+
+The function call `range(1, 10, 2)` should return `[1, 3, 5, 7, 9]`.
+Make sure it also works with negative step values so that `range(5, 2, -1)`
+produces `[5, 4, 3, 2]`.
+***
+* [Homework 5](homework#homework-05)
