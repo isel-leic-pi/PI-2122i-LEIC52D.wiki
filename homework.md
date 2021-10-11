@@ -33,4 +33,4 @@ Implement `function inspect(obj)`:
 Complete the 2 exercises at the end of Chapter 4 - Data Structures: Objects and Arrays:
 
 1. [A list](https://eloquentjavascript.net/04_data.html#i_nSTX34CM1M)
-1. [Deep Comparison](https://eloquentjavascript.net/04_data.html#i_nSTX34CM1M)
+1. [Deep Comparison](https://eloquentjavascript.net/04_data.html#i_IJBU+aXOIC)
