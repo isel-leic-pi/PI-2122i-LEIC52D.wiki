@@ -114,6 +114,8 @@ produces `[5, 4, 3, 2]`.
 
 * Review [Homework 5](homework#homework-05)
 ***
+* `for...in` statement iterates over all _enumerable properties_
+* `for...of` statement creates a loop iterating over _iterable objects_ (`<=>` Java `for(.. : ..)` and C# `foreach(.. in ..)`)
 * Comparing Imperative approach _versus_ Functional
 * Expresses _How_ rather than _What_
 * Higher-order functions
