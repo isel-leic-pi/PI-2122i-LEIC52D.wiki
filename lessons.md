@@ -2,8 +2,9 @@
 * _04-10-2021_ - [Lesson 01 - Intro](#aula-01)
 * _04-10-2021_ - [Lesson 02 - JavaScript Environment - Chapter 1 and 2](#aula-02)
 * _07-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
-* _07-10-2021_ - [Lesson 04 - Arrays and Objects - Chapter 4](#aula-04)
-* _07-10-2021_ - [Lesson 05 - Exercises](#aula-05)
+* _11-10-2021_ - [Lesson 04 - Arrays and Objects - Chapter 4](#aula-04)
+* _11-10-2021_ - [Lesson 05 - Exercises](#aula-05)
+* _14-10-2021_ - [Lesson 06 - Higher-order functions - Chapter 5](#aula-05)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -108,3 +109,15 @@ Make sure it also works with negative step values so that `range(5, 2, -1)`
 produces `[5, 4, 3, 2]`.
 ***
 * [Homework 5](homework#homework-05)
+
+## <a name="aula-06">Lesson 06 - Higher-order functions - Chapter 5</a>
+
+* Review [Homework 5](homework#homework-05)
+***
+* Comparing Imperative approach _versus_ Functional
+* Expresses _How_ rather than _What_
+* Higher-order functions
+***
+* SLIDES: [pi-week02.pdf](slides/pi-week02.pdf)
+***
+* [Homework 6](homework#homework-06)

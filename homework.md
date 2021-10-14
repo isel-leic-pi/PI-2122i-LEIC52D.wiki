@@ -34,3 +34,12 @@ Complete the 2 exercises at the end of Chapter 4 - Data Structures: Objects and 
 
 1. [A list](https://eloquentjavascript.net/04_data.html#i_nSTX34CM1M)
 1. [Deep Comparison](https://eloquentjavascript.net/04_data.html#i_IJBU+aXOIC)
+
+## Homework 06
+
+Implement the 3 exercises at the end of Chapter 5 - Higher-order functions:
+
+1. [Flattening](https://eloquentjavascript.net/05_higher_order.html#i_aIOczlLyX1)
+1. [Your own loop](https://eloquentjavascript.net/05_higher_order.html#i_gKQ1S54F4o)
+1. [Everything](https://eloquentjavascript.net/05_higher_order.html#i_SmbRSAd5GA)
+
