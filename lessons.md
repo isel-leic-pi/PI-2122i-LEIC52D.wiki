@@ -4,7 +4,9 @@
 * _07-10-2021_ - [Lesson 03 - Functions - Chapter 3](#aula-03)
 * _11-10-2021_ - [Lesson 04 - Arrays and Objects - Chapter 4](#aula-04)
 * _11-10-2021_ - [Lesson 05 - Exercises](#aula-05)
-* _14-10-2021_ - [Lesson 06 - Higher-order functions - Chapter 5](#aula-05)
+* _14-10-2021_ - [Lesson 06 - Higher-order functions - Chapter 5](#aula-06)
+* _17-10-2021_ - [Lesson 07 - Tests and Modules - Chapter 8 and 10](#aula-07)
+* _17-10-2021_ - [Lesson 08 - Secret life of Objects - Chapter 6](#aula-08)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -123,3 +125,39 @@ produces `[5, 4, 3, 2]`.
 * SLIDES: [pi-week02.pdf](slides/pi-week02.pdf)
 ***
 * [Homework 6](homework#homework-06)
+
+## <a name="aula-07">Lesson 07 - Tests and Modules - Chapter 8 and 10</a>
+
+* **CommonJS**
+* `require('path')`
+* `module.exports = ...`
+***
+* EcmaScript modules
+* ES module’s interface is not a single value but a set of named bindings.
+* A binding named `default`, it is treated as the module’s main exported value.
+* ES module imports happen before a module’s script starts running.
+* An exporting module may change the value of the binding at any time, and the modules that import it will see its new value.
+***
+* JavaScript Testing Frameworks: _nodeunit_, _mocha_, _jest_, etc
+* Using _jest_:
+  1. `npm install --save-dev jest`  
+  3. `npm install --save-dev @types/jest` -- To provide full typing and e.g. intellisense in VS Code
+  3. `jest --init` -- Generate a basic configuration file
+  4. `"env": { ... "jest/globals": true}` -- to avoid ES Lint errors on Jest use.
+  4. `npm i -D @babel/preset-env` and add to a `babel.config.js` the following `module.exports = {presets: ['@babel/preset-env']}` to allow ES modules.
+  4. `npm run test` calls `jest` to run tests
+  5. `jest --coverage` to check code coverage
+* Code Coverage
+***
+* `toBe` for identity comparison.
+* `toEqual` fir equality.
+
+## <a name="aula-08">Lesson 08 - Secret life of Objects - Chapter 6</a>
+
+* Review [Homework 6](homework#homework-06)
+* Prototypes
+* `{}` - instance with a prototype of `Object`
+* `Object.create(studentPrototype)` - instance with given prototype
+* Prototype shared across instances with that prototype.
+***
+* SLIDES: [pi-week03.pdf](slides/pi-week03.pdf)
