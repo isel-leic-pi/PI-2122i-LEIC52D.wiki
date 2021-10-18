@@ -5,6 +5,7 @@
 * [Evaluation PT](evaluation)
 * [Bibliography](bibliography)
 * [Homeworks](homework)
+* [Practical Assignments](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/PracticalAssignments)
 
 ***
 
