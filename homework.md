@@ -43,3 +43,18 @@ Implement the 3 exercises at the end of Chapter 5 - Higher-order functions:
 1. [Your own loop](https://eloquentjavascript.net/05_higher_order.html#i_gKQ1S54F4o)
 1. [Everything](https://eloquentjavascript.net/05_higher_order.html#i_SmbRSAd5GA)
 
+## Homework 07
+
+Implement the function `tracksOfTopArtist(country)` that returns the tracks for
+the first artist in the top artists of the given `country`.
+
+This function should  reuse the functions `getTopArtists(country)` and
+`getTopTracks(artist)`.
+
+## Homework 08
+
+Using the function `getBodySize(url)` implement another function `sumBodiesSizes(...urls)`
+that returns the sum of the response bodies' lengths for given `urls`.
+
+**DO NOT use either `Promise.all()` or `new Promise((...))`**
+
