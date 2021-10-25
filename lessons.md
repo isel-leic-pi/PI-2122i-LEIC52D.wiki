@@ -216,6 +216,6 @@ Array.prototype.flatten = function() {return this.reduce((p, c) => p.concat(c),[
 * `JSON.parse()` and `JSON.stringify()`
 * Implementing `getTopTracks(artist)` and `getTopArtists(country)`
 ***
-* [Homework 7](homework#homework-07) and * [Homework 8](homework#homework-08)
+* [Homework 7](homework#homework-07) and [Homework 8](homework#homework-08)
 ***
 * SLIDES: [pi-week04-async.pdf](slides/pi-week04-async.pdf)
