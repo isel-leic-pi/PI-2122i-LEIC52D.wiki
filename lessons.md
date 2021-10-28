@@ -10,6 +10,7 @@
 * _21-10-2021_ - [Lesson 09 - Secret life of Objects - Chapter 6](#aula-09)
 * _25-10-2021_ - [Lesson 10 - Asynchronous Programming - Chapter 11](#aula-10)
 * _25-10-2021_ - [Lesson 11 - Asynchronous Programming - Chapter 11](#aula-11)
+* _28-10-2021_ - [Lesson 12 - Asynchronous Programming - Chapter 11](#aula-12)
 
 
 **Reference Book**: 
@@ -217,5 +218,21 @@ Array.prototype.flatten = function() {return this.reduce((p, c) => p.concat(c),[
 * Implementing `getTopTracks(artist)` and `getTopArtists(country)`
 ***
 * [Homework 7](homework#homework-07) and [Homework 8](homework#homework-08)
+***
+* SLIDES: [pi-week04-async.pdf](slides/pi-week04-async.pdf)
+
+
+## <a name="aula-12">Lesson 12 - Asynchronous Programming - Chapter 11</a>
+
+* [Homework 8](homework#homework-08)
+* Alert to the eventually **sequential** execution resulting of inlining continuations
+* Keep it **concurrent** and chase _scalability_
+* First dispatch concurent operations and collect `Promise` instances.
+***
+* `Promise.all()` - takes an iterable of promises and returns a single `Promise`
+that resolves to an array of the results of the input promises.
+* `async` / `await` -- "_allows you to write pseudo-synchronous code to describe asynchronous computation._":
+  * Forgetting `try/catch` may lead to _Unresolved Promises Warning_!
+  * Chaining consecutive `await` calls may lead to a _sequential_ execution!
 ***
 * SLIDES: [pi-week04-async.pdf](slides/pi-week04-async.pdf)
