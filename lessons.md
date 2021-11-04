@@ -11,6 +11,7 @@
 * _25-10-2021_ - [Lesson 10 - Asynchronous Programming - Chapter 11](#aula-10)
 * _25-10-2021_ - [Lesson 11 - Asynchronous Programming - Chapter 11](#aula-11)
 * _28-10-2021_ - [Lesson 12 - Asynchronous Programming - Chapter 11](#aula-12)
+* _03-11-2021_ - [Lesson 13 - HTTP - MDN Basics of HTTP](#aula-13)
 
 
 **Reference Book**: 
@@ -236,3 +237,25 @@ that resolves to an array of the results of the input promises.
   * Chaining consecutive `await` calls may lead to a _sequential_ execution!
 ***
 * SLIDES: [pi-week04-async.pdf](slides/pi-week04-async.pdf)
+
+## <a name="aula-13">Lesson 13 - HTTP - MDN Basics of HTTP</a>
+
+* [Basics of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP)
+* [HTTP Messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages)
+* [Client requests and Server responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Session)
+* [Identifying resources on the Web](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Identifying_resources_on_the_Web)
+* Uniform Resource Identifiers (URIs)
+* [MIME types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
+* [Content Negotiation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation)
+***
+HTTP server in Node.js with standard `http` module
+* `const server = http.createServer((req, res) => ...)` - instance of HTTP server.
+* `server.listen(8000)` - run and listen on port.
+* `res.writeHead(statusCode[, statusMessage][, headers])`
+* `res.write(chunk)` -  sends a chunk of the response body.
+* `res.end([data])` - signals that response headers and body have been sent
+***
+Playing both _server_ and _client_ roles, e.g.:
+* `<--- html ---` _drum-web-app_ `<--- json ---`  _vinyl-web-api_ `<--- json ---` _last.fm_
+***
+* SLIDES: [pi-week06-HTTP.pdf](slides/pi-week06-HTTP.pdf)
