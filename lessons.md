@@ -11,7 +11,10 @@
 * _25-10-2021_ - [Lesson 10 - Asynchronous Programming - Chapter 11](#aula-10)
 * _25-10-2021_ - [Lesson 11 - Asynchronous Programming - Chapter 11](#aula-11)
 * _28-10-2021_ - [Lesson 12 - Asynchronous Programming - Chapter 11](#aula-12)
-* _03-11-2021_ - [Lesson 13 - HTTP - MDN Basics of HTTP](#aula-13)
+* _04-11-2021_ - [Lesson 13 - HTTP - MDN Basics of HTTP](#aula-13)
+* _08-11-2021_ - [Lesson 14 - Introducing Express (a Web Framework)](#aula-14)
+* _08-11-2021_ - Lesson 15 - Checkpoint of Assignment 1
+
 
 
 **Reference Book**: 
@@ -259,3 +262,15 @@ Playing both _server_ and _client_ roles, e.g.:
 * `<--- html ---` _drum-web-app_ `<--- json ---`  _vinyl-web-api_ `<--- json ---` _last.fm_
 ***
 * SLIDES: [pi-week06-HTTP.pdf](slides/pi-week06-HTTP.pdf)
+
+## <a name="aula-13">Lesson 14 - Introducing Express (a Web Framework)</a>
+
+* [Web Frameworks](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#web_frameworks)
+* [Introducing Express](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#introducing_express)
+* [What does express code look like](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#what_does_express_code_look_like)
+* [Helloworld Express](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#helloworld_express)
+* [Creating route _handlers_](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#creating_route_handlers)
+* [Using **middleware**](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#using_middleware)
+* [Serving static files](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#serving_static_files)
+* [Handling Errors](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#handling_errors)
+
