@@ -261,7 +261,7 @@ HTTP server in Node.js with standard `http` module
 Playing both _server_ and _client_ roles, e.g.:
 * `<--- html ---` _drum-web-app_ `<--- json ---`  _vinyl-web-api_ `<--- json ---` _last.fm_
 <a target="_blank" href="pi-week06-HTTP.gif">
-    <img width="720" src="assets/isel-mpd-2020-week9-Async-Programming.gif">
+    <img width="720" src="https://raw.githubusercontent.com/wiki/isel-leic-pi/PI-2122i-LEIC52D/pi-week06-HTTP.gif">
 </a>
 ***
 * SLIDES: [pi-week06-HTTP.pdf](slides/pi-week06-HTTP.pdf)
