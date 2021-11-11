@@ -58,3 +58,8 @@ that returns the sum of the response bodies' lengths for given `urls`.
 
 **DO NOT use either `Promise.all()` or `new Promise((...))`**
 
+## Homework 09
+
+Add to `tasks-db.js` module an `updateTask(username, id, due, title, description)` that updates
+the task with `ìd` of user `username` with new data.
+Also, implement the corresponding unit test.
