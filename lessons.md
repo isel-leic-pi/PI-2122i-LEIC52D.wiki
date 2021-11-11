@@ -14,7 +14,7 @@
 * _04-11-2021_ - [Lesson 13 - HTTP - MDN Basics of HTTP](#aula-13)
 * _08-11-2021_ - [Lesson 14 - Introducing Express (a Web Framework)](#aula-14)
 * _08-11-2021_ - Lesson 15 - Checkpoint of Assignment 1
-
+* _11-11-2021_ - [Lesson 16 - Basics of Express](#aula-16)
 
 
 **Reference Book**: 
