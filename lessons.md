@@ -315,3 +315,58 @@ Playing both _server_ and _client_ roles, e.g.:
   * `update /users/:username/tasks/:taskId` - Updates the task properties
   ***
   * [Homework 9](homework#homework-09)
+
+## <a name="aula-17">Lesson 17 - Integration tests</a>
+
+* Homework 9 - Implement `updateTask` in `tasks-db`
+***
+* Error Handler -- added at the end of the pipeline by default.
+* Error Handler custom - `function(err, req, resp, next)`
+* `next(err)` -- pass errors to Express.
+***
+* _Integration tests_ -- testing functionality by groups of modules
+* `supertest`:
+```js
+const request = require('supertest')
+const express = require('express')
+/**
+ * Setup express instance and routes
+ */
+const app = express()
+require('./../lib/tasky-routes')(app)
+
+test('Get all tasks for username gamboa', () => {
+    return request(app)
+        .get('/users/gamboa/tasks')
+        .set('Accept', 'application/json')
+        .expect('Content-Type', /json/)
+        .expect(200)
+        .then(resp => {
+            expect(resp.body.length).toBe(3)
+        })
+})
+```
+
+## <a name="aula-18">Lesson 18 - OpenAPI</a>
+
+* [OpenAPI standard](https://oai.github.io/Documentation/specification-structure.html)
+* Swagger UI tool to visualize and interact with the API’s resources. 
+  * It’s automatically generated from your OpenAPI Specification.
+* `swagger-ui-express` -- serve auto-generated swagger-ui API docs from express, based on a OpenAPI definition.
+```js
+const swaggerUi = require('swagger-ui-express')
+const YAML = require('yamljs')
+const openapi = YAML.load('./openapi.yaml')
+...
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(openapi))
+```
+* `jest-openapi` -- Jest matchers for asserting that HTTP responses satisfy an OpenAPI spec.
+```js
+const jestOpenAPI = require('jest-openapi').default
+jestOpenAPI(process.cwd() +  '/openapi.yaml')
+...
+    expect(resp).toSatisfyApiSpec()
+    expect(resp.body).toSatisfySchemaInApiSpec('task')
+```
+* `router.put('/users/:username/tasks/:taskId', (req, res, next) => {...`
+* `app.use(express.json())` - to parse HTTP request body and fullfil `req.body`
