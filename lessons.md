@@ -17,6 +17,9 @@
 * _11-11-2021_ - [Lesson 16 - Basics of Express](#aula-16)
 * _15-11-2021_ - [Lesson 17 - Integration tests](#aula-17)
 * _15-11-2021_ - [Lesson 18 - OpenAPI](#aula-18)
+* _23-11-2021_ - Lesson 19 - Assignment 2 - Laboratory and app.swaggerhub.com
+* _23-11-2021_ - Lesson 20 - Assignment 2 - Laboratory and app.swaggerhub.com
+
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
