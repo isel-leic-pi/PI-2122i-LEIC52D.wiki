@@ -19,7 +19,7 @@
 * _15-11-2021_ - [Lesson 18 - OpenAPI](#aula-18)
 * _21-11-2021_ - Lesson 19 - Assignment 2 - Laboratory and app.swaggerhub.com
 * _21-11-2021_ - Lesson 20 - Assignment 2 - Laboratory and app.swaggerhub.com
-* _25-11-2021_ - [Lesson 22 - Web Api and in--memory repository](#aula22)
+* _25-11-2021_ - [Lesson 22 - Web Api and in--memory repository](#aula-22)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
