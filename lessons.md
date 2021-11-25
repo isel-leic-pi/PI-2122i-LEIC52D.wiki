@@ -17,9 +17,9 @@
 * _11-11-2021_ - [Lesson 16 - Basics of Express](#aula-16)
 * _15-11-2021_ - [Lesson 17 - Integration tests](#aula-17)
 * _15-11-2021_ - [Lesson 18 - OpenAPI](#aula-18)
-* _23-11-2021_ - Lesson 19 - Assignment 2 - Laboratory and app.swaggerhub.com
-* _23-11-2021_ - Lesson 20 - Assignment 2 - Laboratory and app.swaggerhub.com
-
+* _21-11-2021_ - Lesson 19 - Assignment 2 - Laboratory and app.swaggerhub.com
+* _21-11-2021_ - Lesson 20 - Assignment 2 - Laboratory and app.swaggerhub.com
+* _25-11-2021_ - [Lesson 22 - Web Api and in--memory repository](aula22)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -374,3 +374,20 @@ jestOpenAPI(process.cwd() +  '/openapi.yaml')
 ```
 * `router.put('/users/:username/tasks/:taskId', (req, res, next) => {...`
 * `app.use(express.json())` - to parse HTTP request body and fullfil `req.body`
+
+## <a name="aula-22">Lesson 22 - Web Api and in--memory repository</a>
+
+* Martin Fowler “_Enterprise applications are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data_” [Fowler, 2003]. 
+* Simplistic view: &#128194; `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` &#128100;
+* 3 Layers or Tiers
+* Example: BD SQL `-->` JDBC `-->` Model + Services `-->` HTML + CSS + Css `-->` &#127760;
+* Example:
+```
+Last.fm API     ---> fetch    ---> lastfm \
+                                           ---> service ---> web-api
+tasks.json File ---> tasks-db ---> users  /
+```
+* Replacing `tasks-db` by `tasks-in-mem` (_in memory_)
+* Using `Promise.resolve(...)` and `Promise.reject(...)` to comply with a Promises-based API.
+***
+* SLIDES: [pi-week07-webapi-router-serv-repo.pdf](slides/pi-week07-webapi-router-serv-repo.pdf)
