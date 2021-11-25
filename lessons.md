@@ -383,9 +383,9 @@ jestOpenAPI(process.cwd() +  '/openapi.yaml')
 * Example: BD SQL `-->` JDBC `-->` Model + Services `-->` HTML + CSS + Css `-->` &#127760;
 * Example:
 ```
-Last.fm API     ---> fetch    ---> lastfm \
+Last.fm API     ---> fetch ---> lastfm  \
                                            ---> service ---> web-api
-tasks.json File ---> tasks-db ---> users  /
+tasks.json File ---> fs    ---> tasks-db/
 ```
 * Replacing `tasks-db` by `tasks-in-mem` (_in memory_)
 * Using `Promise.resolve(...)` and `Promise.reject(...)` to comply with a Promises-based API.
