@@ -20,6 +20,9 @@
 * _21-11-2021_ - Lesson 19 - Assignment 2 - Laboratory and app.swaggerhub.com
 * _21-11-2021_ - Lesson 20 - Assignment 2 - Laboratory and app.swaggerhub.com
 * _25-11-2021_ - [Lesson 22 - Web Api and in--memory repository](#aula-22)
+* _28-11-2021_ - Lesson 23 - Assignment 2 - Laboratory
+* _28-11-2021_ - Lesson 24 - Assignment 2 - Laboratory
+* _02-12-2021_ - [Lesson 25 - HTML and CSS](#aula-25)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -391,3 +394,31 @@ tasks.json File ---> fs    ---> tasks-db/
 * Using `Promise.resolve(...)` and `Promise.reject(...)` to comply with a Promises-based API.
 ***
 * SLIDES: [pi-week07-webapi-router-serv-repo.pdf](slides/pi-week07-webapi-router-serv-repo.pdf)
+
+## <a name="aula-25">Lesson 25 - HTML and CSS</a>
+
+* HTML: structure and content semantics
+* E.g. semantic elements: `<caption>`, `<thead>`, `<nav>`, etc
+* Elements, Tags and Attributes
+* Text nodes
+* HTML basics:
+   * `<!DOCTYPE html>`
+   * `<html>`, `<body>`
+   * `<head>`
+   * `<meta charset="utf-8">`
+* _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+* Box model
+* _Margin_, _Border_ e _Padding_
+* Block <vs> Inline elements.
+***
+* CSS: styling language to define HTML content presentation.
+* CSS: _Selector_, _Properties_ e _Values_
+* Syntax: `selector { property: value; ...}`
+* Type selector e.g. `elementname`; Class selector `.classname`; ID selector `#idname`;
+* _inline_, _internal_ e _external_ styles.
+***
+* **GetBootstrap**
+* `<link href="bootstrap.min.css" rel="stylesheet">`
+* Responsive, mobile-first front-end web development
+***
+* [Serving static files](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#serving_static_files)
