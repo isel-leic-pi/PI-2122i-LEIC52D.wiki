@@ -23,6 +23,9 @@
 * _28-11-2021_ - Lesson 23 - Assignment 2 - Laboratory
 * _28-11-2021_ - Lesson 24 - Assignment 2 - Laboratory
 * _02-12-2021_ - [Lesson 25 - HTML and CSS](#aula-25)
+* _06-12-2021_ - Lesson 26 - Assignment 2 - Laboratory
+* _06-12-2021_ - Lesson 27 - Assignment 2 - Laboratory
+* _09-12-2021_ - [Lesson 28 - Template engine](#lesson-28)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -422,3 +425,24 @@ tasks.json File ---> fs    ---> tasks-db/
 * Responsive, mobile-first front-end web development
 ***
 * [Serving static files](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#serving_static_files)
+* Project folder structure: 
+  * `lib` - backend modules
+  * `public` - static resources
+  * `views` - dynamic views
+
+## <a name="aula-28">Lesson 28 - Template engine</a>
+
+* _Web templates_ (such as JSP, Handlebars or Thymeleaf) are based in HTML documents,
+which are augmented with template specific _markers_ (e.g. `<%`, `{{}}` or `${}`) representing
+dynamic information that can be replaced at runtime by the results of corresponding
+computations to produce a _view_
+* Handlebars - https://github.com/pillarjs/hbs
+* `model` -- **context object** -- accessed in the _view_ through `{{.}}`
+* Layouts and `{{{body}}}`
+* Express with handlebars:
+  1. `npm install --save hbs`
+  2. `app.set('view engine', 'hbs')`
+  4. `resp.render(<view name>, <context object>)`
+*  _view handlebars_ : 
+   * `{{#each property-array}} … {{/each}}`
+   * `{{#if }} ...{{/else }}`
