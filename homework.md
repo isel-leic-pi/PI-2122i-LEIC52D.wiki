@@ -63,3 +63,14 @@ that returns the sum of the response bodies' lengths for given `urls`.
 Add to `tasks-db.js` module an `updateTask(username, id, due, title, description)` that updates
 the task with `ìd` of user `username` with new data.
 Also, implement the corresponding unit test.
+
+## Homework 10
+
+Add to the web app of `lesson28-tasky-ui-template-engine`
+a route for `/users/:username/tasks` that renders a view 
+with a table containing the tasks for that `username`.
+
+Link each user presented in `/users` with corresponding 
+`/users/:username/tasks`.
+
+Add the bootstrap class `table` to that table to enhance its look and feel.
