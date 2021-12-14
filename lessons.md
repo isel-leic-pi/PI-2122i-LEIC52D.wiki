@@ -27,7 +27,7 @@
 * _06-12-2021_ - Lesson 27 - Assignment 2 - Laboratory
 * _09-12-2021_ - [Lesson 28 - Template engine](#lesson-28)
 * _13-12-2021_ - [Lesson 29 - Web Forms](#lesson-29)
-* _13-12-2021_ - [Lesson 30 - ElasticSearch](#lesson-30)
+* _13-12-2021_ - [Lesson 30 -  Commanding-Databases-via HTTP](#lesson-30)
 
 
 **Reference Book**: 
@@ -466,7 +466,7 @@ computations to produce a _view_
 * Body parameters on `req.body`
 * Post/Redirect/Get (PRG) idiom that lets the page shown after a form submission be reloaded, shared, or bookmarked without ill effects.
 
-## <a name="aula-30">Lesson 30 - ElasticSearch</a>
+## <a name="aula-30">Lesson 30 -  Commanding-Databases-via HTTP</a>
 
 * Download: https://www.elastic.co/downloads/elasticsearch
 * ElasticSearch - Resources are JSON documents
