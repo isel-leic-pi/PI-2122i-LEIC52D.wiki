@@ -26,6 +26,9 @@
 * _06-12-2021_ - Lesson 26 - Assignment 2 - Laboratory
 * _06-12-2021_ - Lesson 27 - Assignment 2 - Laboratory
 * _09-12-2021_ - [Lesson 28 - Template engine](#lesson-28)
+* _13-12-2021_ - [Lesson 29 - Web Forms](#lesson-29)
+* _13-12-2021_ - [Lesson 30 - ElasticSearch](#lesson-30)
+
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -446,3 +449,55 @@ computations to produce a _view_
 *  _view handlebars_ : 
    * `{{#each property-array}} … {{/each}}`
    * `{{#if }} ...{{/else }}`
+***
+* [Homework 10](homework#homework-10)
+
+## <a name="aula-29">Lesson 29 - Web Forms</a>
+
+* [Web Form](https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data) - "_convenient user-friendly way to configure an HTTP request to send data to a server._"
+* On the client side the `<form>` element defines how the data will be sent.
+  * the `action` attribute defines **where** the data gets sent (e.g. URL).
+  * the `method` attribute defines **how** data is sent.
+  * the `enctype` attribute lets you specify the value of the `Content-Type` HTTP header.
+  * by default, `enctype` value is `application/x-www-form-urlencoded`
+* A form submitted with the GET method sends the data appended to the URL.
+* A form submitted with the POST method includes the data in the request body (i.e. _payload_).
+* Server side Express: `app.use(bodyParser.urlencoded({ extended: false }))`
+* Body parameters on `req.body`
+* Post/Redirect/Get (PRG) idiom that lets the page shown after a form submission be reloaded, shared, or bookmarked without ill effects.
+
+## <a name="aula-30">Lesson 30 - ElasticSearch</a>
+
+* Download: https://www.elastic.co/downloads/elasticsearch
+* ElasticSearch - Resources are JSON documents
+* ElasticSearch - _schema-free_ + RESTful + NoSQL
+* ElasticSearch - Stores and indexes JSON documents  via HTTP:
+  * [Elasticsearch Guide 7.16 » REST APIs » Document APIs » Index API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html)
+* _run_: `> elasticsearch`
+* RESTFull API: HTTP based + Resources by URI
+  * HTTP GET - returns a resource
+  * HTTP PUT - updates a resource identified by given URI
+  * HTTP POST - inserts a new resources and generates a new URI
+  * HTTP DELETE - removes a resource
+* URI for a document = `<elastic host>:<port>/index/_doc_/<_id>`
+* Document properties:
+```js
+{
+  _id: ...     // unique identifier
+  _source: ... // JSON document body
+}
+```
+* Use cases:
+   * `curl http://localhost:9200/_cat             ` -- info about the _cluster_
+   * `curl http://localhost:9200/_cat/indices     ` -- listing _indexes_
+   * `curl -X PUT http://localhost:9200/tasks     ` -- Create the index `tasks`
+   * `curl http://localhost:9200/tasks            ` -- details about a particular _index_, e.g. `tasks`
+   * `curl http://localhost:9200/tasks/_search    ` -- listing documents of an _index_, e.g. `tasks`
+* Manipulate documents. E.g. document with `_id` = `x9zy7`: 
+   * Get: `curl http://localhost:9200/tasks/_doc_/x9zy7`
+   * Remove: `curl -X DELETE http://localhost:9200/tasks/_doc_/x9zy7`
+   * Update: `curl -X PUT http://localhost:9200/tasks/_doc_/x9zy7 --data "...."`
+   * Inserting a new document, which returns the value of the auto generated `_id`. E.g:
+```
+curl -X POST --data "@task-data.json" -H "Content-Type: application/json" http://localhost:9200/tasks/_doc
+```
