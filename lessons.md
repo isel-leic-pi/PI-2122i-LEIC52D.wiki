@@ -29,6 +29,7 @@
 * _13-12-2021_ - [Lesson 29 - Web Forms](#aula-29)
 * _13-12-2021_ - [Lesson 30 -  Commanding-Databases-via HTTP](#aula-30)
 * _16-12-2021_ - [Lesson 31 -  Tasks Module with ElasticSearch](#aula-31)
+* _06-01-2022_ - [Lesson 32 - Frontend Js and DOM](#aula-32)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -551,3 +552,37 @@ curl -X POST --data "@task-data.json" -H "Content-Type: application/json" http:/
 </table>
 
 * [ElasticSearch support to control when changes are visible to search](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-refresh.html)
+
+## <a name="aula-32">Lesson 32 - Frontend Js and DOM</a>
+
+* _front-end_ -- Resources in HTML, CSS and JavaScript to produce a GUI
+* `<script type='text/javascript' src='/js/tasky.js'></script>`
+* [JavaScript DOM API](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction):
+  * Data representation of the objects that comprise the structure and content of a document on the web.
+  * API that enables the connection between web pages to scripts/programming languages.
+* `fetch()` - Browser API to perform HTTTP request in Javascript.
+  * `node-fetch` shares the same API of `fetch()`
+***
+* Use cases of Javascript DOM:
+  * `window` - reference to a `Window` object that contains a `document`
+  * `document` – reference to root `Element`
+  * `document.location` – information about the URL of the document
+  * `document.getElementById(<String>)` - return an `Element` by its id
+  * `<Element>.addEventListener(type: String, listener: Function)`
+  * `<Node>.querySelector(<selector>)` – first occurrence 
+  * `<Node>.querySelectorAll(<selector>)` – returns a list of `Node` objects with all occurrences
+  * `<Node>.insertAdjacentHTML(position, String)` - where `position` may be: `'afterbegin'`, `'beforeend'`, etc
+  * `<Node>.innerHTML` - gets or sets the HTML or XML markup contained within the element.
+  * `<Node>.remove()` - removes the node from the document it belongs to.
+***
+* `Event` – _EventHandler_ and _EventListener_
+```js
+interface EventTarget : Node{ 
+   void  addEventListener(String type, EventListener listener, bool Capture/Buble);
+}
+```
+* e.g. `buttonElement.addEventListener('click', function (event) {...})`
+* Alternative: `node.["on" + type] = handler()`: **AVOID** it in HTML documents.
+  * Event handler property as a placeholder, to which a single event handler can be assigned.
+***
+* SLIDES: [pi-week09-webapi-router-and-webapp.pdf](slides/pi-week09-webapi-router-and-webapp.pdf)
