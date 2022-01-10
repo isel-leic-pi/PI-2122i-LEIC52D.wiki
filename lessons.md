@@ -29,7 +29,9 @@
 * _13-12-2021_ - [Lesson 29 - Web Forms](#aula-29)
 * _13-12-2021_ - [Lesson 30 -  Commanding-Databases-via HTTP](#aula-30)
 * _16-12-2021_ - [Lesson 31 -  Tasks Module with ElasticSearch](#aula-31)
-* _06-01-2022_ - [Lesson 32 - Frontend Js and DOM](#aula-32)
+* _03-01-2022_ - Lesson 32 - Assignment 3 - Laboratory
+* _03-01-2022_ - Lesson 33 - Assignment 3 - Laboratory
+* _06-01-2022_ - [Lesson 34 - Frontend Js and DOM](#aula-34)
 
 **Reference Book**: 
 * [Eloquent JavaScript (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -553,7 +555,7 @@ curl -X POST --data "@task-data.json" -H "Content-Type: application/json" http:/
 
 * [ElasticSearch support to control when changes are visible to search](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-refresh.html)
 
-## <a name="aula-32">Lesson 32 - Frontend Js and DOM</a>
+## <a name="aula-34">Lesson 34 - Frontend Js and DOM</a>
 
 * _front-end_ -- Resources in HTML, CSS and JavaScript to produce a GUI
 * `<script type='text/javascript' src='/js/tasky.js'></script>`
