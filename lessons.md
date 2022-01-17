@@ -654,3 +654,13 @@ Tasky  Web App:
 ## <a name="aula-38">Lesson 38 - Authentication and `passport`: login/logout</a>
 
 * Implement login and logout on _tasky_ web app
+* `res.locals` - contains local variables available only to the view(s).
+  * Useful for _state_ used by `layout.hbs`
+  * e.g. `res.locals.alert = req.session.alert`
+```hbs
+{{#if alert}}<div class="alert><strong>{{alert.title}}</strong>{{alert.message}}...
+```
+  * e.g. `res.locals.user = req.user`
+```hbs
+{{#if user}}<h1 class="display-6">{{user.username}}...
+```
